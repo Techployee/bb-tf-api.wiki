@@ -4,4 +4,6 @@ This wiki will cover how to use the API. Use the sidebar items to navigate throu
 
 The base URL that will be used through the wiki is 
 
-`http://api.techployee.com/boombeach/`
+```ruby
+http://api.techployee.com/boombeach/
+```
