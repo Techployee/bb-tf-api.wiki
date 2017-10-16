@@ -1,5 +1,5 @@
 ## Task force details
-To get your task force details use the following
+Use your tag at the end of the URL to grab the details of your task force.
 
 `http://api.techployee.com/boombeach/tf/tag/2LLRYQPR`
 
@@ -8,7 +8,7 @@ _Note that the hashtag symbol is not entered._
 
 
 ## Task force details on a date
-To get your task force details for a specific date using the following
+Use your tag/date to get details on a specific date.
 
 `http://api.techployee.com/boombeach/tf/tag/2LLRYQPR/2017-10-15`
 
