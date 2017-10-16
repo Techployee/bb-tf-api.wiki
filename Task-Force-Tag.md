@@ -32,6 +32,37 @@ to get details between a date range.
 
 _The date format is _yyyy-mm-dd__
 
-
+```json
+status	200
+statusMessage	"3 date range found"
+lastUpdated	"2017-10-16 03:27:26"
+result	
+tag	"2LLRYQPR"
+name	"Angry Turtles"
+family	"Angry"
+size	25
+dates	
+0	
+2017-10-14	
+forcePoints	35845
+highestRank	1
+highestForcePoints	37731
+operationStarted	820
+operationSuccessRate	58
+1	
+2017-10-15	
+forcePoints	35709
+highestRank	1
+highestForcePoints	37731
+operationStarted	821
+operationSuccessRate	58
+2	
+2017-10-16	
+forcePoints	35744
+highestRank	1
+highestForcePoints	37731
+operationStarted	822
+operationSuccessRate	58
+`
 
 
