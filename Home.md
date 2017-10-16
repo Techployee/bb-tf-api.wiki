@@ -1,6 +1,6 @@
 Welcome,
 
-This wiki will cover how to use the API. Use the sidebar items to navigate through each section.
+This wiki will cover how to use the API. Use the sidebar contents on the right to navigate to each section.
 
 ## 2017-10-15
 * Json properties now use camel case, sorry if this has caused any inconveniences.
