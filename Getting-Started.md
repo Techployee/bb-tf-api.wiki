@@ -1,6 +1,6 @@
 Getting started is very simple. All you need to do is change the end of the URL to grab data in JSON format.
 
-The base URL that will be used through the wiki is 
+The base URL that will be used throughout the wiki is 
 
 ```ruby
 http://api.techployee.com/boombeach/
