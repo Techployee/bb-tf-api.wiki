@@ -28,7 +28,7 @@ Use
 
 to get details between a date range.
 
-`http://api.techployee.com/boombeach/tf/tag/2LLRYQPR/2017-10-14/2017/10/16`
+`http://api.techployee.com/boombeach/tf/tag/2LLRYQPR/2017-10-14/2017-10-16`
 
 _The date format is _yyyy-mm-dd__
 
