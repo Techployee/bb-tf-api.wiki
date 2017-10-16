@@ -8,6 +8,24 @@ at the end of the URL to grab the details of your task force.
 
 _Note that the hashtag symbol is not entered._
 
+```json
+status	200
+statusMessage	"Task Force found"
+lastUpdated	"2017-10-16 03:27:26"
+result	
+tag	"2LLRYQPR"
+name	"Angry Turtles"
+family	"Angry"
+forcePoints	35744
+intel	66
+size	25
+players	24
+operationStarted	822
+operationSuccessRate	58
+highestRank	1
+highestForcePoints	37731
+age	822
+```
 
 
 ## Task force details on a date
@@ -20,6 +38,26 @@ to get details on a specific date.
 `http://api.techployee.com/boombeach/tf/tag/2LLRYQPR/2017-10-15`
 
 _The date format is _yyyy-mm-dd__
+
+```json
+status	200
+statusMessage	"Task Force found"
+lastUpdated	"2017-10-15 05:14:55"
+result	
+tag	"2LLRYQPR"
+name	"Angry Turtles"
+family	"Angry"
+forcePoints	35845
+intel	180
+size	25
+players	22
+operationStarted	820
+operationSuccessRate	58
+highestRank	1
+highestForcePoints	37731
+age	820
+```
+
 
 
 ## Task force details between dates
@@ -63,6 +101,6 @@ highestRank	1
 highestForcePoints	37731
 operationStarted	822
 operationSuccessRate	58
-`
+```
 
 
