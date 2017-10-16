@@ -1,3 +1,5 @@
 Welcome,
 
-This wiki will cover how to use the API. Use the sidebar contents on the right to navigate to each section.
+This wiki will give you clear instructions on how to use the API. 
+
+Please use the sidebar contents menu on the right to navigate to each section.
