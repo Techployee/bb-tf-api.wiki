@@ -1,10 +1,9 @@
 ## Task force details
-Use 
+To grab the details of your task force use the following 
 ```ruby
 tag/2LLRYQPR
 ```
-
-at the end of the URL to grab the details of your task force.
+at the end of the URL.
 
 ```ruby
 http://api.techployee.com/boombeach/tf/tag/2LLRYQPR
@@ -33,14 +32,11 @@ age	822
 
 
 ## Task force details on a date
-Use 
+To get details on a specific date use
 
 ```ruby
 tag/2LLRYQPR/date
 ```
-
-to get details on a specific date.
-
 ```ruby
 http://api.techployee.com/boombeach/tf/tag/2LLRYQPR/2017-10-15
 ```
@@ -69,12 +65,10 @@ age	820
 
 
 ## Task force details between dates
-Use
+To get details between a date ranges.
 ```ruby
 tag/2LLRYQPR/fromdate/todate
 ```
-
-to get details between a date range.
 
 ```ruby
 http://api.techployee.com/boombeach/tf/tag/2LLRYQPR/2017-10-14/2017-10-16
