@@ -1,6 +1,14 @@
-[Home](https://github.com/Techployee/bb-tf-api/wiki)<br/>
-[Getting Started](https://github.com/Techployee/bb-tf-api/wiki/Getting-Started)<br/>
-[Tag](https://github.com/Techployee/bb-tf-api/wiki/Task-Force-Tag)<br/>
-[Size](https://github.com/Techployee/bb-tf-api/wiki/Task-Force-Size)<br/>
-[Family](https://github.com/Techployee/bb-tf-api/wiki/Task-Force-Family)<br/>
-[Compare](https://github.com/Techployee/bb-tf-api/wiki/Task-Force-Compare)<br/>
+### Contents
+
+**[Home](https://github.com/Techployee/bb-tf-api/wiki)**
+
+**[Getting Started](https://github.com/Techployee/bb-tf-api/wiki/Getting-Started)**
+
+**[Tag](https://github.com/Techployee/bb-tf-api/wiki/Task-Force-Tag)**
+
+**[Size](https://github.com/Techployee/bb-tf-api/wiki/Task-Force-Size)**
+
+**[Family](https://github.com/Techployee/bb-tf-api/wiki/Task-Force-Family)**
+
+**[Compare](https://github.com/Techployee/bb-tf-api/wiki/Task-Force-Compare)**
+
