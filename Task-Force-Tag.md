@@ -1,4 +1,3 @@
-## Task force details
 To grab the details of your task force use the following 
 ```ruby
 tag/2LLRYQPR
