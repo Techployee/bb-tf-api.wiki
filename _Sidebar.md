@@ -1,7 +1,7 @@
-Home
-Getting Started
-Task Force
- Tag
- Size
- Family
- Size
+* Home
+* Getting Started
+* Task Force
+*  Tag
+*  Size
+*  Family
+*  Size
