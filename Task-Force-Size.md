@@ -1,4 +1,3 @@
-## Task force size
 To grab all of the task forces of a specific size use
 ```ruby
 size/5
