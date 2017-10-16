@@ -1,4 +1,4 @@
-To compare two different Task Forces use
+To compare two different task forces use
 ```ruby
 compare/tf1/tf2
 ```
@@ -49,7 +49,7 @@ highestForcePoints	"Angry Snacks (2713)"
 
 ## Compare on a specific date
 
-To compare two different Task Forces on a specific date use
+To compare two different task forces on a specific date use
 ```ruby
 compare/tf1/tf2/date
 ```
