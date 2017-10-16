@@ -1,4 +1,4 @@
-To grab all of the task forces of a specific family
+To grab all of the task forces of a specific family use
 ```ruby
 family/Angry
 ```
