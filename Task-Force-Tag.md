@@ -15,7 +15,7 @@ status	200
 statusMessage	"Task Force found"
 lastUpdated	"2017-10-16 03:27:26"
 result	
-tag	"2LLRYQPR"
+tag	"#2LLRYQPR"
 name	"Angry Turtles"
 family	"Angry"
 forcePoints	35744
@@ -47,7 +47,7 @@ status	200
 statusMessage	"Task Force found"
 lastUpdated	"2017-10-15 05:14:55"
 result	
-tag	"2LLRYQPR"
+tag	"#2LLRYQPR"
 name	"Angry Turtles"
 family	"Angry"
 forcePoints	35845
@@ -80,7 +80,7 @@ status	200
 statusMessage	"0 date range found"
 lastUpdated	"2017-10-16 03:27:26"
 result	
-tag	"2LLRYQPR"
+tag	"#2LLRYQPR"
 name	"Angry Turtles"
 family	"Angry"
 size	25
