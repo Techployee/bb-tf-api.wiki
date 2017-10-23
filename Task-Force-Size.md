@@ -16,7 +16,7 @@ statusMessage	"3 Task Force has been found"
 lastUpdated	"2017-10-16 03:27:26"
 result	
 0	
-tag	"9LJJ00CQ"
+tag	"#9LJJ00CQ"
 name	"RDT Rat Pack"
 family	"Reddit"
 forcePoints	6369
