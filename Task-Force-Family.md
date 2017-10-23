@@ -14,7 +14,7 @@ statusMessage	"3 Task Force has been found"
 lastUpdated	"2017-10-16 03:27:26"
 result	
 0	
-tag	"9QRGQJUC"
+tag	"#9QRGQJUC"
 name	"YouAngryBro?"
 family	"Angry"
 forcePoints	24260
@@ -27,7 +27,7 @@ highestRank	1
 highestForcePoints	24444
 age	60
 1	
-tag	"8Q20CVRL"
+tag	"#8Q20CVRL"
 name	"Angry Monkeys"
 family	"Angry"
 forcePoints	34776
@@ -40,7 +40,7 @@ highestRank	1
 highestForcePoints	36415
 age	569
 2	
-tag	"2LLRYQPR"
+tag	"#2LLRYQPR"
 name	"Angry Turtles"
 family	"Angry"
 forcePoints	35744
