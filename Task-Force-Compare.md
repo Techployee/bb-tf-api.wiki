@@ -16,7 +16,7 @@ result
 date	"2017-10-16"
 tfs	
 0	
-tag	"8VYCQPJU"
+tag	"#8VYCQPJU"
 name	"Angry Snacks"
 family	"Angry"
 forcePoints	33488
@@ -29,7 +29,7 @@ highestRank	3
 highestForcePoints	36020
 age	418
 1	
-tag	"8JR2UV0C"
+tag	"#8JR2UV0C"
 name	"Angry Lions"
 family	"Angry"
 forcePoints	32667
@@ -67,7 +67,7 @@ result
 date	"2017-10-15"
 tfs	
 0	
-tag	"8VYCQPJU"
+tag	"#8VYCQPJU"
 name	"Angry Snacks"
 family	"Angry"
 forcePoints	33554
@@ -80,7 +80,7 @@ highestRank	3
 highestForcePoints	36020
 age	417
 1	
-tag	"8JR2UV0C"
+tag	"#8JR2UV0C"
 name	"Angry Lions"
 family	"Angry"
 forcePoints	32656
