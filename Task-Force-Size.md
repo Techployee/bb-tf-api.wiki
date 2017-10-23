@@ -29,7 +29,7 @@ highestRank	6
 highestForcePoints	13491
 age	135
 1	
-tag	"8QRY9LLR"
+tag	"#8QRY9LLR"
 name	"Slayers"
 family	"None"
 forcePoints	8820
@@ -42,7 +42,7 @@ highestRank	70
 highestForcePoints	10390
 age	504
 2	
-tag	"9Q0L2UGU"
+tag	"#9Q0L2UGU"
 name	"Phoenix Collide"
 family	"Phoenix"
 forcePoints	12550
