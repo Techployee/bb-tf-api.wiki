@@ -5,7 +5,7 @@ compare/tf1/tf2
 at the end of the URL.
 
 ```ruby
-http://api.techployee.com/boombeach/tf/compare/8vycqpju/8jr2uv0c
+http://api.techployee.com/boombeach/tf/compare/2llryqpr/8jr2uv0c
 ```
 
 ```json
@@ -56,7 +56,7 @@ compare/tf1/tf2/date
 at the end of the URL.
 
 ```ruby
-http://api.techployee.com/boombeach/tf/compare/8vycqpju/8jr2uv0c/2017-10-15
+http://api.techployee.com/boombeach/tf/compare/2llryqpr/8jr2uv0c/2017-10-15
 ```
 
 ```json
