@@ -5,46 +5,46 @@ compare/tf1/tf2
 at the end of the URL.
 
 ```ruby
-http://api.techployee.com/boombeach/tf/compare/2llryqpr/8jr2uv0c
+http://api.techployee.com/boombeach/tf/compare/2llryqpr/8q20cvrl
 ```
 
 ```json
 status	200
 statusMessage	"Task Force compared"
-lastUpdated	"2017-10-16 03:27:26"
+lastUpdated	"2018-02-10 13:30:17"
 result	
-date	"2017-10-16"
+date	"2018-02-10"
 tfs	
 0	
-tag	"#8VYCQPJU"
-name	"Angry Snacks"
+tag	"#2LLRYQPR"
+name	"Angry Turtles"
 family	"Angry"
-forcePoints	33488
-intel	107
 size	25
-players	25
-operationStarted	418
-operationSuccessRate	54
-highestRank	3
-highestForcePoints	36020
-age	418
-1	
-tag	"#8JR2UV0C"
-name	"Angry Lions"
-family	"Angry"
-forcePoints	32667
-intel	159
-size	25
-players	25
-operationStarted	420
+forcePoints	36380
+intel	7
+players	24
+operationStarted	939
 operationSuccessRate	62
-highestRank	7
-highestForcePoints	33307
-age	420
+highestRank	1
+highestForcePoints	37731
+age	939
+1	
+tag	"#8Q20CVRL"
+name	"Angry Monkeys"
+family	"Angry"
+size	25
+forcePoints	35812
+intel	34
+players	24
+operationStarted	685
+operationSuccessRate	58
+highestRank	1
+highestForcePoints	36415
+age	686
 comparing	
-forcePoints	"Angry Snacks (821)"
-highestRank	"Angry Snacks (4)"
-highestForcePoints	"Angry Snacks (2713)"
+forcePoints	"Angry Turtles (568)"
+highestRank	"Angry Monkeys (0)"
+highestForcePoints	"Angry Turtles (1316)"
 ```
 
 ## Compare on a specific date
@@ -56,45 +56,45 @@ compare/tf1/tf2/date
 at the end of the URL.
 
 ```ruby
-http://api.techployee.com/boombeach/tf/compare/2llryqpr/8jr2uv0c/2017-10-15
+http://api.techployee.com/boombeach/tf/compare/2llryqpr/8q20cvrl/2017-10-15
 ```
 
 ```json
 status	200
 statusMessage	"Task Force compared"
-lastUpdated	"2017-10-15 11:45:42"
+lastUpdated	"2018-02-10 13:30:17"
 result	
-date	"2017-10-15"
+date	"2018-02-10"
 tfs	
 0	
-tag	"#8VYCQPJU"
-name	"Angry Snacks"
+tag	"#2LLRYQPR"
+name	"Angry Turtles"
 family	"Angry"
-forcePoints	33554
-intel	167
 size	25
-players	25
-operationStarted	417
-operationSuccessRate	54
-highestRank	3
-highestForcePoints	36020
-age	417
-1	
-tag	"#8JR2UV0C"
-name	"Angry Lions"
-family	"Angry"
-forcePoints	32656
-intel	160
-size	25
-players	25
-operationStarted	419
+forcePoints	36380
+intel	7
+players	24
+operationStarted	939
 operationSuccessRate	62
-highestRank	7
-highestForcePoints	33307
-age	419
+highestRank	1
+highestForcePoints	37731
+age	939
+1	
+tag	"#8Q20CVRL"
+name	"Angry Monkeys"
+family	"Angry"
+size	25
+forcePoints	35812
+intel	34
+players	24
+operationStarted	685
+operationSuccessRate	58
+highestRank	1
+highestForcePoints	36415
+age	686
 comparing	
-forcePoints	"Angry Snacks (898)"
-highestRank	"Angry Snacks (4)"
-highestForcePoints	"Angry Snacks (2713)"
+forcePoints	"Angry Turtles (568)"
+highestRank	"Angry Monkeys (0)"
+highestForcePoints	"Angry Turtles (1316)"
 ```
 
